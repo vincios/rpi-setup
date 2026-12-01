@@ -11,7 +11,6 @@ server:
   logLevel: "info"
   logFile: "console"
 
-  authSecret: "YOUR-AUTH-SECRET-HERE"
   dataDir: "/var/lib/netbird"
 
   auth:
@@ -30,7 +29,6 @@ server:
   store:
     engine: "postgres"
     dsn: "host=database user=postgres password=YOUR-PASSWORD-HERE dbname=netbird_data port=5432"
-    encryptionKey: "YOUR-ENCRYPTION-KEY-HERE"
   authStore:
     engine: "postgres"
     dsn: "host=database port=5432 user=postgres password=YOUR-PASSWORD-HERE dbname=netbird_auth sslmode=disable"
