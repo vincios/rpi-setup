@@ -41,7 +41,7 @@ services:
         max-file: "3"
 
   database:
-    image: postgres:17
+    image: postgres:18
     container_name: crowdsec_database
     restart: unless-stopped
     networks: [crowdsec]
