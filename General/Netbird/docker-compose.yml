@@ -99,7 +99,7 @@ services:
         max-file: "2"
 
   database:
-    image: postgres:latest
+    image: postgres:18
     container_name: netbird-database
     restart: unless-stopped
     networks: [netbird]
